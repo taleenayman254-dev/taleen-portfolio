@@ -62,7 +62,7 @@ const projects = [
   {
     title: "الإدارة المالية – جرير",
     description: "دراسة حالة تتضمن تحليلًا ماليًا لشركة جرير.",
-    image: "asset/image/projects/jarir.jpg",
+    image: "jarir.jpg",
     file: "asset/project/jarir-finance.pdf",
     category: "finance",
     categoryLabel: "إدارة مالية",
