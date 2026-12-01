@@ -24,7 +24,7 @@ const projects = [
     title: "مشروع A Little Green",
     description: "تطوير فكرة متجر متخصص في النباتات والهدايا مع الحلول التسويقية.",
     image: "little-green.jpg",
-    file: "little-green_compressed.pdf",
+    file: "https://taleenayman254-dev.github.io/taleen-portfolio/little-green_compressed.pdf",
     category: "strategy",
     categoryLabel: "استراتيجية",
     tags: ["استراتيجية التسويق", "تطوير الأفكار", "تجربة العملاء"],
