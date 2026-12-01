@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تالين الفلفلان | الملف المهني</title>
+<meta name="description" content="الموقع الشخصي لتالين الفلفلان، طالبة تسويق بجامعة أم القرى.">
+
+<link rel="icon" type="image/jpeg" href="asset/image/icon.jpeg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+<script src="js/data.js" defer></script>
+<script src="js/main.js" defer></script>
+</head>
+
+<body>
+<header class="site-header">
+<nav class="container nav-bar">
+<a class="brand" href="#hero">تالين الفلفلان</a>
+<ul class="nav-links">
+<li><a href="#about">عنّي</a></li>
+<li><a href="#skills">المهارات</a></li>
+<li><a href="#projects">المشاريع</a></li>
+<li><a href="#contact">التواصل</a></li>
+</ul>
+<button id="theme-toggle" class="theme-btn" type="button">الوضع الداكن 🌙</button>
+</nav>
+</header>
+
+<main>
+<section id="hero" class="hero">
+<div class="container hero-content">
+<span id="greeting-text" class="greeting-badge">مرحباً بك في ملفي المهني</span>
+<h1>تالين الفلفلان</h1>
+<p class="hero-role">طالبة تسويق | مهتمة بالتسويق الرقمي</p>
+<p class="hero-bio">
+طالبة بكالوريوس تسويق بجامعة أم القرى، مهتمة بالتسويق الرقمي والتخطيط للحملات التسويقية وتحليل السوق وسلوك المستهلك. أسعى إلى تطوير مهاراتي واكتساب الخبرة العملية وتطبيق معرفتي الأكاديمية في مشاريع وتجارب واقعية.
+</p>
+<div class="hero-actions">
+<a href="#projects" class="btn btn-primary">استعرض مشاريعي</a>
+<a href="asset/cv.pdf" class="btn btn-outline" target="_blank" rel="noopener">عرض السيرة الذاتية</a>
+<a href="asset/cv.pdf" class="btn btn-outline" download>تحميل السيرة الذاتية</a>
+</div>
+</div>
+</section>
+
+<section id="about" class="section reveal">
+<div class="container">
+<h2 class="section-title">عنّي</h2>
+<div class="bento-grid">
+
+<article class="bento-card bento-wide">
+<h3>نبذة مختصرة</h3>
+<p>طالبة بكالوريوس تسويق مهتمة بفهم عالم الأعمال والتسويق، وتطوير الأفكار وتحويلها إلى خطط وحملات تسويقية فعّالة. أعمل على تنمية مهاراتي في التخطيط التسويقي والبحث وتحليل سلوك المستهلك، وأسعى لاكتساب خبرة عملية تثري مسيرتي المهنية.</p>
+</article>
+
+<article class="bento-card bento-photo">
+<img class="avatar" src="asset/image/avatar.jpeg" alt="الصورة الشخصية لتالين">
+<strong>تالين الفلفلان</strong>
+<span>طالبة تسويق</span>
+</article>
+
+<article class="bento-card">
+<h3>الجامعة والتخصص</h3>
+<p>بكالوريوس التسويق<br>جامعة أم القرى<br>كلية إدارة واقتصاد</p>
+</article>
+
+<article class="bento-card">
+<h3>اهتماماتي</h3>
+<p>التسويق الرقمي، تخطيط الحملات، تحليل السوق، سلوك المستهلك، وصناعة المحتوى.</p>
+</article>
+
+<article class="bento-card">
+<h3>طموحي المهني</h3>
+<p>اكتساب الخبرة العملية وتطوير مهاراتي في مجال التسويق، والمساهمة في تنفيذ الأفكار والمشاريع التسويقية.</p>
+</article>
+
+</div>
+</div>
+</section>
+
+<section id="skills" class="section reveal">
+<div class="container">
+<h2 class="section-title">المهارات</h2>
+<ul class="skills-list">
+<li>التسويق الرقمي</li>
+<li>التخطيط التسويقي</li>
+<li>البحث التسويقي</li>
+<li>تحليل السوق</li>
+<li>سلوك المستهلك</li>
+<li>تخطيط الحملات</li>
+<li>تحليل البيانات</li>
+<li>صناعة المحتوى</li>
+<li>العمل الجماعي</li>
+<li>التواصل</li>
+<li>إدارة الوقت</li>
+<li>حل المشكلات</li>
+</ul>
+</div>
+</section>
+
+<section id="projects" class="section reveal">
+<div class="container">
+<h2 class="section-title">مشاريعي</h2>
+
+<div class="filter-bar" role="group" aria-label="تصفية المشاريع">
+<button class="filter-btn active" data-category="all" aria-pressed="true">الكل</button>
+<button class="filter-btn" data-category="campaign" aria-pressed="false">الحملات التسويقية</button>
+<button class="filter-btn" data-category="strategy" aria-pressed="false">الاستراتيجيات</button>
+<button class="filter-btn" data-category="research" aria-pressed="false">الأبحاث والتحليلات</button>
+<button class="filter-btn" data-category="finance" aria-pressed="false">الإدارة المالية</button>
+<button class="filter-btn" data-category="marketing-management" aria-pressed="false">إدارة التسويق</button>
+</div>
+
+<div id="projects-grid" class="projects-grid" aria-live="polite"></div>
+</div>
+</section>
+
+<section id="contact" class="section reveal">
+<div class="container">
+<h2 class="section-title">التواصل</h2>
+<div class="contact-box">
+<p>يسعدني التواصل والتعاون في المشاريع والفرص التدريبية والمبادرات المرتبطة بمجال التسويق.</p>
+
+<div class="contact-links">
+  <a class="btn btn-primary"
+     href="mailto:TaleenA2020@hotmail.com">
+    البريد الإلكتروني
+  </a>
+
+  <button id="copy-email-btn"
+          class="btn btn-outline"
+          data-email="TaleenA2020@hotmail.com"
+          type="button">
+    نسخ البريد 📋
+  </button>
+
+  <a class="btn btn-outline"
+     href="https://www.linkedin.com/in/toota-ayman-66504b3a1"
+     target="_blank" rel="noopener">
+    LinkedIn
+  </a>
+
+  <a class="btn btn-outline"
+     href="https://github.com/taleenayman254-dev"
+     target="_blank" rel="noopener">
+    GitHub
+  </a>
+
+  <a class="btn btn-outline"
+     href="https://x.com/taleen202026"
+     target="_blank" rel="noopener">
+    X
+  </a>
+</div>
+
+<p id="copy-feedback" class="copy-feedback" aria-live="polite"></p>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="site-footer">
+<div class="container">
+<p>© <span id="year">2026</span> تالين الفلفلان — جميع الحقوق محفوظة</p>
+</div>
+</footer>
+
+<template id="project-card-template">
+<article class="project-card">
+<img class="project-img" src="" alt="" loading="lazy">
+<div class="project-body">
+<span class="project-category"></span>
+<h3 class="project-title"></h3>
+<p class="project-highlight"></p>
+<p class="project-desc"></p>
+<div class="project-tags"></div>
+<div class="project-links">
+<a class="project-link demo-link" href="#" target="_blank" rel="noopener">عرض المشروع</a>
+</div>
+</div>
+</article>
+</template>
+
+</body>
+</html>
